@@ -38,3 +38,13 @@ Checked and found clean: `framework.jar`, `services.jar` (contains only vendor r
 3. Reboot, then factory reset from Settings so `/data` starts clean.
 
 To restore the original, write `stock_backup/super.img` at the same address.
+
+## Verified after flashing (2026-11-29)
+The box was flashed with `super_clean.img` and factory reset, then checked with `scripts/tv_verify_clean.bat` (it got a new IP, 192.168.0.61):
+- All 13 removed paths are gone from the running system, including `daemon12138`, `preinstall.sh`, `/system/preinstall`, `init.box.rc`, the app stores, the updaters and the disguised apps.
+- None of the flagged processes are running, and none of the flagged packages (Magis, Aptoide, Xuper, Kora, vendor stores/OTA) are installed.
+- `/data/adb` and `/data/local/tmp` are empty apart from the WebView flags file.
+- Package verification settings are back to Android defaults (no longer forced off).
+- The only outside network connections go to Google (Play services, Play Store, Assistant). Port 8872 on localhost is Bluetooth's standard btsnoop debug socket.
+
+Still present by design: setuid `su` (shell group only), userdebug build, and network ADB on port 2025. Turn off network debugging when you aren't using it.
