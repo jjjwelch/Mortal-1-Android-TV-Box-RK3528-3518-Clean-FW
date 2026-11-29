@@ -1,0 +1,15 @@
+=== DEVICE SHA256 === 
+16607168945671b14b26d1cc32570ba7bc710076adcf99239307bdf3a1f42b26  /dev/block/by-name/security
+72490918d2b0c623cca85f4bc17d9bab9b90dd903634db5588015556b2696e00  /dev/block/by-name/uboot
+bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8  /dev/block/by-name/trust
+485628a1cf7341ee46e0af8b9d43d6686b354d9f313118a3537f24d90d057f40  /dev/block/by-name/misc
+66ddccfca0d25ad3300645e08dd0b840d9cf3b5513edaa5d81731f253845a9aa  /dev/block/by-name/dtbo
+76ff77959f2451ee3838de5b2d90a0e21017345cac4f7ce56c9da7a630edc752  /dev/block/by-name/vbmeta
+134d9c62868cbf6abba10cca541614c0ba0647fe7f962829cb777df3f803a736  /dev/block/by-name/boot
+28671cbb99c5961da54e83b72a3ca5f0f603a95ae328fe2ba4d957bcc1b598b8  /dev/block/by-name/recovery
+3201548f7070f0ae5adf2c869b15df99b5f85ca51feda443c1597c130976619a  /dev/block/by-name/backup
+47e01863def54f0472e174e8bc53ffe98c7a3f20f726965498cbe3c406f46102  /dev/block/by-name/metadata
+d198fa6e330a163cdbf6fc41eefa0fda96fcc1c144482cb8efed8c17f00a49e3  /dev/block/by-name/baseparameter
+af2667ce2520f25d20cf06e65757dc2345c98d97f20a01259ca364c60d2998ba  /dev/block/by-name/super
+bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8  /dev/block/by-name/mmcblk0boot0
+bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8  /dev/block/by-name/mmcblk0boot1

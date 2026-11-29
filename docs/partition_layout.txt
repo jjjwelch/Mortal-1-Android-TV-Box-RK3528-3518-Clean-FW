@@ -1,0 +1,117 @@
+total 0
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 backup -> /dev/block/mmcblk0p9
+lrwxrwxrwx 1 root root 21 1969-12-31 19:00 baseparameter -> /dev/block/mmcblk0p12
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 boot -> /dev/block/mmcblk0p7
+lrwxrwxrwx 1 root root 21 1969-12-31 19:00 cache -> /dev/block/mmcblk0p10
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 dtbo -> /dev/block/mmcblk0p5
+lrwxrwxrwx 1 root root 21 1969-12-31 19:00 metadata -> /dev/block/mmcblk0p11
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 misc -> /dev/block/mmcblk0p4
+lrwxrwxrwx 1 root root 18 1969-12-31 19:00 mmcblk0 -> /dev/block/mmcblk0
+lrwxrwxrwx 1 root root 23 1969-12-31 19:00 mmcblk0boot0 -> /dev/block/mmcblk0boot0
+lrwxrwxrwx 1 root root 23 1969-12-31 19:00 mmcblk0boot1 -> /dev/block/mmcblk0boot1
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 recovery -> /dev/block/mmcblk0p8
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 security -> /dev/block/mmcblk0p1
+lrwxrwxrwx 1 root root 21 1969-12-31 19:00 super -> /dev/block/mmcblk0p13
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 trust -> /dev/block/mmcblk0p3
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 uboot -> /dev/block/mmcblk0p2
+lrwxrwxrwx 1 root root 21 1969-12-31 19:00 userdata -> /dev/block/mmcblk0p14
+lrwxrwxrwx 1 root root 20 1969-12-31 19:00 vbmeta -> /dev/block/mmcblk0p6
+major minor  #blocks  name
+
+   1        0       8192 ram0
+   1        1       8192 ram1
+   1        2       8192 ram2
+   1        3       8192 ram3
+   1        4       8192 ram4
+   1        5       8192 ram5
+   1        6       8192 ram6
+   1        7       8192 ram7
+   1        8       8192 ram8
+   1        9       8192 ram9
+   1       10       8192 ram10
+   1       11       8192 ram11
+   1       12       8192 ram12
+   1       13       8192 ram13
+   1       14       8192 ram14
+   1       15       8192 ram15
+   7        0      34036 loop0
+   7        8      12052 loop1
+   7       16       3512 loop2
+   7       24        804 loop3
+   7       32        804 loop4
+   7       40       2144 loop5
+   7       48       3124 loop6
+   7       56       3512 loop7
+   7       64      21100 loop8
+   7       72      34036 loop9
+   7       80      12052 loop10
+   7       88        524 loop11
+   7       96        288 loop12
+   7      104      10952 loop13
+   7      112        268 loop14
+   7      120       1096 loop15
+ 254        0    1535776 zram0
+ 179        0    7634944 mmcblk0
+ 179        1       4096 mmcblk0p1
+ 179        2       4096 mmcblk0p2
+ 179        3       4096 mmcblk0p3
+ 179        4       4096 mmcblk0p4
+ 179        5       4096 mmcblk0p5
+ 179        6       1024 mmcblk0p6
+ 179        7      65536 mmcblk0p7
+ 179        8      98304 mmcblk0p8
+ 179        9     393216 mmcblk0p9
+ 179       10     393216 mmcblk0p10
+ 179       11      65536 mmcblk0p11
+ 179       12       1024 mmcblk0p12
+ 179       13    2457600 mmcblk0p13
+ 179       14    4134880 mmcblk0p14
+ 179       32       4096 mmcblk0boot0
+ 179       64       4096 mmcblk0boot1
+ 253        0    1612732 dm-0
+ 253        1        256 dm-1
+ 253        2      47952 dm-2
+ 253        3     134360 dm-3
+ 253        4       7612 dm-4
+ 253        5        788 dm-5
+ 253        6        256 dm-6
+ 253        7     102600 dm-7
+   7      128       5216 loop16
+   7      136       8980 loop17
+   7      144       3008 loop18
+   7      152      19356 loop19
+   7      160       2960 loop20
+   7      168        268 loop21
+   7      176        268 loop22
+   7      184       8532 loop23
+   7      192      18444 loop24
+   7      200       2828 loop25
+   7      208      25292 loop26
+   7      216      15180 loop27
+   7      224       3248 loop28
+   7      232        760 loop29
+   7      240       2312 loop30
+   7      248       3348 loop31
+   7      256       4284 loop32
+   7      264       4448 loop33
+   7      272      25152 loop34
+   7      280      20888 loop35
+ 253       36      20924 dm-36
+ 253       32       2924 dm-32
+ 253       37       2972 dm-37
+ 253       29        256 dm-29
+ 253       31        256 dm-31
+ 253       38       8896 dm-38
+ 253       17        740 dm-17
+ 253       30       8452 dm-30
+ 253       11       4400 dm-11
+ 253       10       4236 dm-10
+ 253       20       2280 dm-20
+ 253       26       3208 dm-26
+ 253       27      18288 dm-27
+ 253       21      15048 dm-21
+ 253        9      20712 dm-9
+ 253       25      25084 dm-25
+ 253       12      24944 dm-12
+ 253       15       3308 dm-15
+ 253       28       2792 dm-28
