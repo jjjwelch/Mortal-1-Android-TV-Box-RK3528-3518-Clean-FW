@@ -2,6 +2,10 @@
 
 A free "Google_TV" box (Mortal T1-type, Rockchip RK3528 sold as RK3518, AIC8800 Wi-Fi, 8 GB eMMC) came with malware built into its firmware. This repo holds the audit, the tools and the build script that produce a cleaned stock Android image.
 
+> **Want the finished version?** This repo is the first clean-up. Two companion projects build on it:
+> - **[Mortal-1 Custom Firmware](https://github.com/jjjwelch/Mortal-1-Android-TV-Box-RK3528-3518-Custom-FW)**: this clean image, tuned (honest RAM, faster memory and graphics), with a custom boot screen and a themed, see-through Settings. Ready-to-build kit with step-by-step flashing instructions.
+> - **[Mortal-1 Custom TV Launcher](https://github.com/jjjwelch/Mortal-1-Custom-TV-Launcher)**: the sci-fi solar-system home screen built into the custom firmware. It also installs on its own on Android 9 or newer.
+
 **Not included:** firmware images, because of their size and because they're vendor binaries. Keep your own `stock_backup/` safe somewhere else.
 
 ## Device fingerprint
